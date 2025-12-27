@@ -1,0 +1,1 @@
+current AWS Function HTML trigger https://wgjdyix4qo23c4vvfnhflrn5vu0tlfcr.lambda-url.us-east-2.on.aws/
